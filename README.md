@@ -59,18 +59,7 @@ python hill_climbing_dag.py
 - Plato bölgesinde (x ≈ 10-20) yön bilgisi olmadığı için tırmanıcı yerinde kalır.
 - Çok sayıda deneme yapınca sayaç, algoritmanın başarı oranını kabaca gösterir (dağın şekline bağlı).
 
-### Bilinen eksikler / yapılacaklar
 
-- [ ] Ekran görüntüsü veya GIF ekle (`docs/demo.gif`)
-- [ ] **Random restart**: takılınca yeniden başlayan bir mod ekle
-- [ ] **Simulated annealing**: kötü adımı bazen kabul eden bir mod ekle, karşılaştır
-- [ ] Adım büyüklüğünü ayarlanabilir yap (şu an sadece bir yan komşuya bakıyor)
-- [ ] Animasyon hızı için slider
-- [ ] Sayaç sıfırlama butonu
-- [ ] "Otomatik N deneme" modu ve sonuçların yüzdelik grafiği
-- [ ] Dağı kullanıcının değiştirebilmesi
-- [ ] Basit testler (`pytest`): `adim()` mantığı için
-- [ ] Değişken ve yorumlar Türkçe; uluslararası katkı için İngilizce README eklenebilir
 
 ### Teknik notlar
 
