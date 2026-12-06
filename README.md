@@ -61,10 +61,6 @@ python hill_climbing_dag.py
 
 
 
-### Teknik notlar
 
-- `btn` ve `anim` değişkenleri modül düzeyinde tutulmalı. Silinirse Python çöp toplayıcı buton ve animasyonu yok eder.
-- Eğer pencere açılmıyorsa matplotlib backend sorunu olabilir: `pip install pyqt5` veya `pip install tk` dene.
-- Linux'ta `tkinter` ayrı paket olabilir: `sudo apt install python3-tk`.
 
 <img width="1201" height="734" alt="image" src="https://github.com/user-attachments/assets/56306108-cb79-4f16-88a1-e8136df3ffdd" />
