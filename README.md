@@ -19,7 +19,7 @@ Ekranın sağ altındaki sayaç, her denemenin sonucunu biriktirir. Böylece alg
 Python 3.8 veya üzeri gerekir.
 
 ```bash
-git clone https://github.com/KULLANICI_ADIN/hill-climbing-dag.git
+git clone 
 cd hill-climbing-dag
 
 # (önerilen) sanal ortam
